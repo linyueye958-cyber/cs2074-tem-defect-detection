@@ -1,0 +1,166 @@
+filename,candidate_split,source_group_heuristic
+0501_300kx_1nm_clhaadf3_0006.jpg,train,0501_300kx_1nm_clhaadf3
+0501_300kx_1nm_clhaadf3_0008.jpg,train,0501_300kx_1nm_clhaadf3
+0501_300kx_1nm_clhaadf3_0010.jpg,train,0501_300kx_1nm_clhaadf3
+0501_300kx_1nm_clhaadf3_0012.jpg,train,0501_300kx_1nm_clhaadf3
+0501_300kx_1nm_clhaadf3_0014.jpg,train,0501_300kx_1nm_clhaadf3
+0501_300kx_1nm_clhaadf3_0016.jpg,train,0501_300kx_1nm_clhaadf3
+0501_300kx_1nm_clhaadf3_0018.jpg,train,0501_300kx_1nm_clhaadf3
+0501_300kx_1nm_clhaadf3_0020.jpg,train,0501_300kx_1nm_clhaadf3
+0501_300kx_1nm_clhaadf3_0022.jpg,train,0501_300kx_1nm_clhaadf3
+0501_300kx_1nm_clhaadf3_0024.jpg,train,0501_300kx_1nm_clhaadf3
+0501_300kx_1nm_clhaadf3_0026.jpg,train,0501_300kx_1nm_clhaadf3
+0501_300kx_1nm_clhaadf3_0028.jpg,train,0501_300kx_1nm_clhaadf3
+0501_300kx_1nm_clhaadf3_0030.jpg,train,0501_300kx_1nm_clhaadf3
+0501_300kx_1nm_clhaadf3_0031.jpg,train,0501_300kx_1nm_clhaadf3
+0501_300kx_1nm_clhaadf3_0034.jpg,train,0501_300kx_1nm_clhaadf3
+0501_300kx_1nm_clhaadf3_0036.jpg,train,0501_300kx_1nm_clhaadf3
+0501_300kx_1nm_clhaadf3_0038.jpg,train,0501_300kx_1nm_clhaadf3
+0501_300kx_1nm_clhaadf3_0040.jpg,train,0501_300kx_1nm_clhaadf3
+0501_300kx_1nm_clhaadf3_0044.jpg,train,0501_300kx_1nm_clhaadf3
+0501_300kx_1nm_clhaadf3_0046.jpg,train,0501_300kx_1nm_clhaadf3
+0501_300kx_1nm_clhaadf3_0048.jpg,train,0501_300kx_1nm_clhaadf3
+0501_300kx_1nm_clhaadf3_0050.jpg,train,0501_300kx_1nm_clhaadf3
+1ROI_100kx_4100CL_foil1.jpg,train,1ROI_100kx_4100CL_foil1
+200kV_500kx_p2nm_8cmCL_grain1_0002.jpg,train,200kV_500kx_p2nm_8cmCL_grain1
+200kV_500kx_p2nm_8cmCL_grain1_0002_n.jpg,train,200kV_500kx_p2nm_8cmCL_grain1_0002_n
+200kV_500kx_p2nm_8cmCL_grain1_0004_n.jpg,train,200kV_500kx_p2nm_8cmCL_grain1_0004_n
+200kV_500kx_p2nm_8cmCL_grain1_0048 - Copy.jpg,train,200kV_500kx_p2nm_8cmCL_grain1
+200kV_500kx_p2nm_8cmCL_grain1_0050 - Copy.jpg,train,200kV_500kx_p2nm_8cmCL_grain1
+200kV_500kx_p2nm_8cmCL_grain1_0052 - Copy.jpg,train,200kV_500kx_p2nm_8cmCL_grain1
+200kV_500kx_p2nm_8cmCL_grain1_0054 - Copy.jpg,train,200kV_500kx_p2nm_8cmCL_grain1
+200kV_500kx_p2nm_8cmCL_grain1_0056 - Copy.jpg,train,200kV_500kx_p2nm_8cmCL_grain1
+200kV_500kx_p2nm_8cmCL_grain1_0058 - Copy.jpg,train,200kV_500kx_p2nm_8cmCL_grain1
+200kV_500kx_p2nm_8cmCL_grain1_0060 - Copy.jpg,train,200kV_500kx_p2nm_8cmCL_grain1
+200kV_500kx_p2nm_8cmCL_grain1_0062 - Copy.jpg,train,200kV_500kx_p2nm_8cmCL_grain1
+200kV_500kx_p2nm_8cmCL_grain1_0064 - Copy.jpg,train,200kV_500kx_p2nm_8cmCL_grain1
+200kV_500kx_p2nm_8cmCL_grain1_0066 - Copy.jpg,train,200kV_500kx_p2nm_8cmCL_grain1
+200kV_500kx_p2nm_8cmCL_grain1_0068 - Copy.jpg,train,200kV_500kx_p2nm_8cmCL_grain1
+200kV_500kx_p2nm_8cmCL_grain1_0070 - Copy.jpg,train,200kV_500kx_p2nm_8cmCL_grain1
+200kV_500kx_p2nm_8cmCL_grain1_0072 - Copy.jpg,train,200kV_500kx_p2nm_8cmCL_grain1
+200kV_500kx_p2nm_8cmCL_grain1_0074 - Copy.jpg,train,200kV_500kx_p2nm_8cmCL_grain1
+200kV_500kx_p2nm_8cmCL_grain1_0076 - Copy.jpg,train,200kV_500kx_p2nm_8cmCL_grain1
+200kV_500kx_p2nm_8cmCL_grain1_0078 - Copy.jpg,train,200kV_500kx_p2nm_8cmCL_grain1
+200kV_500kx_p2nm_8cmCL_grain1_0080 - Copy.jpg,train,200kV_500kx_p2nm_8cmCL_grain1
+200kV_500kx_p2nm_8cmCL_grain1_0084 - Copy.jpg,train,200kV_500kx_p2nm_8cmCL_grain1
+200kV_500kx_p2nm_8cmCL_grain1_0086 - Copy.jpg,train,200kV_500kx_p2nm_8cmCL_grain1
+200kV_500kx_p2nm_8cmCL_grain1_0090 - Copy.jpg,train,200kV_500kx_p2nm_8cmCL_grain1
+200kV_500kx_p2nm_8cmCL_grain1_0092 - Copy.jpg,train,200kV_500kx_p2nm_8cmCL_grain1
+200kV_500kx_p2nm_8cmCL_grain1_0109.jpg,train,200kV_500kx_p2nm_8cmCL_grain1
+200kV_500kx_p2nm_8cmCL_grain1_0111.jpg,train,200kV_500kx_p2nm_8cmCL_grain1
+200kV_500kx_p2nm_8cmCL_grain1_0129.jpg,train,200kV_500kx_p2nm_8cmCL_grain1
+200kV_500kx_p2nm_8cmCL_grain2_0010.jpg,train,200kV_500kx_p2nm_8cmCL_grain2
+200kV_500kx_p2nm_8cmCL_grain2_0012.jpg,train,200kV_500kx_p2nm_8cmCL_grain2
+200kV_500kx_p2nm_8cmCL_grain2_0036.jpg,train,200kV_500kx_p2nm_8cmCL_grain2
+200kV_500kx_p2nm_8cmCL_grain3_4_0258.jpg,train,200kV_500kx_p2nm_8cmCL_grain3_4
+2501_300kx_1nm_clhaadf3_0032.jpg,test,2501_300kx_1nm_clhaadf3
+2501_300kx_1nm_clhaadf3_0034.jpg,test,2501_300kx_1nm_clhaadf3
+2501_300kx_1nm_clhaadf3_0036.jpg,test,2501_300kx_1nm_clhaadf3
+2501_300kx_1nm_clhaadf3_0038.jpg,test,2501_300kx_1nm_clhaadf3
+2501_300kx_1nm_clhaadf3_0040.jpg,test,2501_300kx_1nm_clhaadf3
+2501_300kx_1nm_clhaadf3_0042.jpg,test,2501_300kx_1nm_clhaadf3
+2501_300kx_1nm_clhaadf3_0044.jpg,test,2501_300kx_1nm_clhaadf3
+2501_300kx_1nm_clhaadf3_0046.jpg,test,2501_300kx_1nm_clhaadf3
+2501_300kx_1nm_clhaadf3_0048.jpg,test,2501_300kx_1nm_clhaadf3
+2501_300kx_1nm_clhaadf3_0050.jpg,test,2501_300kx_1nm_clhaadf3
+2501_300kx_1nm_clhaadf3_0052.jpg,test,2501_300kx_1nm_clhaadf3
+2501_300kx_1nm_clhaadf3_0054.jpg,test,2501_300kx_1nm_clhaadf3
+2ROI_100kx_4100CL_foil1.jpg,train,2ROI_100kx_4100CL_foil1
+3ROI_100kx_4100CL_foil1.jpg,train,3ROI_100kx_4100CL_foil1
+4ROI_100kx_4100CL_foil1.jpg,train,4ROI_100kx_4100CL_foil1
+5401_300kx_1nm_clhaadf3_0004.jpg,train,5401_300kx_1nm_clhaadf3
+5401_300kx_1nm_clhaadf3_0006.jpg,train,5401_300kx_1nm_clhaadf3
+5401_300kx_1nm_clhaadf3_0016.jpg,train,5401_300kx_1nm_clhaadf3
+5401_300kx_1nm_clhaadf3_0018.jpg,train,5401_300kx_1nm_clhaadf3
+5401_300kx_1nm_clhaadf3_0020.jpg,train,5401_300kx_1nm_clhaadf3
+5401_300kx_1nm_clhaadf3_0022.jpg,train,5401_300kx_1nm_clhaadf3
+5401_300kx_1nm_clhaadf3_0024.jpg,train,5401_300kx_1nm_clhaadf3
+5401_300kx_1nm_clhaadf3_0026.jpg,train,5401_300kx_1nm_clhaadf3
+5401_300kx_1nm_clhaadf3_0030.jpg,train,5401_300kx_1nm_clhaadf3
+5ROI_100kx_4100CL_foil1 copy.jpg,train,5ROI_100kx_4100CL_foil1 copy
+6ROI_100kx_4100CL_foil1 copy.jpg,train,6ROI_100kx_4100CL_foil1 copy
+7ROI_100kx_4100CL_foil1 copy.jpg,train,7ROI_100kx_4100CL_foil1 copy
+8ROI_100kx_4100CL_foil1.jpg,train,8ROI_100kx_4100CL_foil1
+9ROI_100kx_4100CL_foil1.jpg,train,9ROI_100kx_4100CL_foil1
+"BF X500K, 01 (2).jpg",train,"BF X500K,"
+"BF X500K, 01 (3).jpg",train,"BF X500K,"
+"BF X500K, 02 (2).jpg",train,"BF X500K,"
+"BF X500K, 03 (2).jpg",train,"BF X500K,"
+"BF X500K, 04.jpg",train,"BF X500K,"
+"BF X500K, 05 (2).jpg",train,"BF X500K,"
+"BF X500K, 05 (3).jpg",train,"BF X500K,"
+"BF X500K, 05.jpg",train,"BF X500K,"
+"BF X500K, 06 (2).jpg",train,"BF X500K,"
+"BF X500K, 06 (3).jpg",train,"BF X500K,"
+"BF X500K, 06.jpg",train,"BF X500K,"
+"BF X500K, 07 (2).jpg",train,"BF X500K,"
+"BF X500K, 08 (2).jpg",train,"BF X500K,"
+"BF X500K, 08 (3).jpg",train,"BF X500K,"
+"BF X500K, 08.jpg",train,"BF X500K,"
+"BF X500K, 09 (3).jpg",train,"BF X500K,"
+"BF X500K, 10 (2).jpg",train,"BF X500K,"
+"BF X500K, 10 (3).jpg",train,"BF X500K,"
+"BF X500K, 10.jpg",train,"BF X500K,"
+"BF X500K, 11 (2).jpg",train,"BF X500K,"
+"BF X500K, 11 (3).jpg",train,"BF X500K,"
+"BF X500K, 11.jpg",train,"BF X500K,"
+"BF X500K, 12 (2).jpg",train,"BF X500K,"
+"BF X500K, 12 (3).jpg",train,"BF X500K,"
+"BF X500K, 12.jpg",train,"BF X500K,"
+"BF X500K, 13 (3).jpg",train,"BF X500K,"
+"BF X500K, 14.jpg",train,"BF X500K,"
+"BF X500K, 15.jpg",train,"BF X500K,"
+"BF X500K, 16.jpg",train,"BF X500K,"
+K713_300kx_store4_grid1_0005.jpg,val,K713_300kx_store4_grid1
+K713_300kx_store4_grid1_0007.jpg,val,K713_300kx_store4_grid1
+K713_300kx_store4_grid1_0009.jpg,val,K713_300kx_store4_grid1
+K713_300kx_store4_grid1_0011.jpg,val,K713_300kx_store4_grid1
+K713_300kx_store4_grid1_0013.jpg,val,K713_300kx_store4_grid1
+K713_300kx_store4_grid1_0015.jpg,val,K713_300kx_store4_grid1
+K713_300kx_store4_grid1_0017.jpg,val,K713_300kx_store4_grid1
+K713_300kx_store4_grid1_0019.jpg,val,K713_300kx_store4_grid1
+dalong1.jpg,train,dalong1
+dalong2.jpg,train,dalong2
+dalong3.jpg,train,dalong3
+g1_backonzone_GBtowardsfrom_0005.jpg,train,g1_backonzone_GBtowardsfrom
+g1_backonzone_GBtowardsfrom_0007.jpg,train,g1_backonzone_GBtowardsfrom
+g1_frontonzone_GBtowardsback_0006.jpg,train,g1_frontonzone_GBtowardsback
+g2_midonzone_GBtowardsfront_0005.jpg,train,g2_midonzone_GBtowardsfront
+g2_midonzone_GBtowardsfront_0010.jpg,train,g2_midonzone_GBtowardsfront
+g2_midonzone_GBtowardsfront_0034.jpg,train,g2_midonzone_GBtowardsfront
+g2_midonzone_GBtowardsmmiddle_0003.jpg,train,g2_midonzone_GBtowardsmmiddle
+g2_midonzone_GBtowardsmmiddle_0005.jpg,train,g2_midonzone_GBtowardsmmiddle
+grid1_roi1_500kx_0p5nm_haadf1_0001.jpg,train,grid1_roi1_500kx_0p5nm_haadf1
+grid1_roi1_500kx_0p5nm_haadf1_0003.jpg,train,grid1_roi1_500kx_0p5nm_haadf1
+grid1_roi1_500kx_0p5nm_haadf1_0005.jpg,train,grid1_roi1_500kx_0p5nm_haadf1
+grid1_roi1_500kx_0p5nm_haadf1_0007.jpg,train,grid1_roi1_500kx_0p5nm_haadf1
+grid1_roi1_500kx_0p5nm_haadf1_0009.jpg,train,grid1_roi1_500kx_0p5nm_haadf1
+grid1_roi1_500kx_0p5nm_haadf1_0011.jpg,train,grid1_roi1_500kx_0p5nm_haadf1
+grid1_roi1_500kx_0p5nm_haadf1_0013.jpg,train,grid1_roi1_500kx_0p5nm_haadf1
+grid1_roi1_500kx_0p5nm_haadf1_0015.jpg,train,grid1_roi1_500kx_0p5nm_haadf1
+grid1_roi1_500kx_0p5nm_haadf1_0017.jpg,train,grid1_roi1_500kx_0p5nm_haadf1
+grid1_roi1_500kx_0p5nm_haadf1_0019.jpg,train,grid1_roi1_500kx_0p5nm_haadf1
+grid1_roi1_500kx_0p5nm_haadf1_0021.jpg,train,grid1_roi1_500kx_0p5nm_haadf1
+grid1_roi1_500kx_0p5nm_haadf1_0023.jpg,train,grid1_roi1_500kx_0p5nm_haadf1
+grid1_roi1_500kx_0p5nm_haadf1_0025.jpg,train,grid1_roi1_500kx_0p5nm_haadf1
+grid1_roi1_500kx_0p5nm_haadf1_0027.jpg,train,grid1_roi1_500kx_0p5nm_haadf1
+grid1_roi1_500kx_0p5nm_haadf1_0029.jpg,train,grid1_roi1_500kx_0p5nm_haadf1
+grid1_roi1_500kx_0p5nm_haadf1_0031.jpg,train,grid1_roi1_500kx_0p5nm_haadf1
+grid1_roi2_500kx_0p5nm_haadf1_0035.jpg,train,grid1_roi2_500kx_0p5nm_haadf1
+grid1_roi2_500kx_0p5nm_haadf1_0037.jpg,train,grid1_roi2_500kx_0p5nm_haadf1
+grid1_roi2_500kx_0p5nm_haadf1_0039.jpg,train,grid1_roi2_500kx_0p5nm_haadf1
+grid1_roi2_500kx_0p5nm_haadf1_0041.jpg,train,grid1_roi2_500kx_0p5nm_haadf1
+grid1_roi2_500kx_0p5nm_haadf1_0044.jpg,train,grid1_roi2_500kx_0p5nm_haadf1
+grid1_roi2_500kx_0p5nm_haadf1_0045.jpg,train,grid1_roi2_500kx_0p5nm_haadf1
+grid1_roi2_500kx_0p5nm_haadf1_0047.jpg,train,grid1_roi2_500kx_0p5nm_haadf1
+grid1_roi2_500kx_0p5nm_haadf1_0049.jpg,train,grid1_roi2_500kx_0p5nm_haadf1
+grid1_roi2_500kx_0p5nm_haadf1_0051.jpg,train,grid1_roi2_500kx_0p5nm_haadf1
+grid1_roi2_500kx_0p5nm_haadf1_0053.jpg,train,grid1_roi2_500kx_0p5nm_haadf1
+grid1_roi2_500kx_0p5nm_haadf1_0055.jpg,train,grid1_roi2_500kx_0p5nm_haadf1
+grid1_roi2_500kx_0p5nm_haadf1_0057.jpg,train,grid1_roi2_500kx_0p5nm_haadf1
+grid1_roi2_500kx_0p5nm_haadf1_0059.jpg,train,grid1_roi2_500kx_0p5nm_haadf1
+grid1_roi2_500kx_0p5nm_haadf1_0061.jpg,train,grid1_roi2_500kx_0p5nm_haadf1
+grid1_roi2_500kx_0p5nm_haadf1_0063.jpg,train,grid1_roi2_500kx_0p5nm_haadf1
+grid1_roi2_500kx_0p5nm_haadf1_0065.jpg,train,grid1_roi2_500kx_0p5nm_haadf1
+grid1_roi2_500kx_0p5nm_haadf1_0067.jpg,train,grid1_roi2_500kx_0p5nm_haadf1
+grid1_roi2_500kx_0p5nm_haadf1_0069.jpg,train,grid1_roi2_500kx_0p5nm_haadf1

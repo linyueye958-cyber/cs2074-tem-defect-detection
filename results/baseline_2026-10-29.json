@@ -1,0 +1,25 @@
+{
+  "date": "2026-10-29",
+  "status": "exploratory_validation_only",
+  "dataset_doi": "10.6084/m9.figshare.8266484",
+  "labels": [
+    "open_loop",
+    "closed_loop",
+    "black_dot"
+  ],
+  "model": "torchvision Faster R-CNN ResNet-50 FPN, pretrained COCO weights; new 4-output predictor",
+  "steps": 800,
+  "split_images": {
+    "train": 145,
+    "val": 8,
+    "test_reserved": 12
+  },
+  "validation_tiles": 32,
+  "AP50": {
+    "open_loop": 0.6619647692000853,
+    "closed_loop": 0.043799464390735954,
+    "black_dot": 0.5368282589913448,
+    "mean": 0.4141974975273886
+  },
+  "note": "Custom 101-point AP50. Filename groups are heuristic; test split untouched. Not comparable to source paper physical-label task."
+}

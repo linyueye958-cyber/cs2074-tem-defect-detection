@@ -1,6 +1,23 @@
 # TEM irradiation defect detection
 
-Code for the CS 2074 Computer Vision semester project by Yueye Lin and Yanzhong Jiang. This repository trains a three-class Faster R-CNN detector on TEM images of irradiated FeCrAl alloy.
+Code for the CS 2074 Computer Vision semester project by Yueye Lin and Yanzhong Jiang.
+
+## Final experiment
+
+The final system detects **dislocation loops, black dots, and dislocation line segments**. The base Faster R-CNN uses 512 px tiles. The final system fuses black-dot detections from the base model and two additional detectors trained on the expanded annotation pool. Loop and line outputs come from the base detector.
+
+| Reviewed test target | Labeled boxes | AP50 |
+| --- | ---: | ---: |
+| Dislocation loop | 252 | 0.827 |
+| Black dot | 120 | 0.775 |
+| Dislocation line segment | 177 | 0.343 |
+| Three-class mean | | 0.648 |
+
+On the same reviewed test labels, the base model scored 0.693 for black dots and 0.621 for the three-class mean. The test line annotations were visually reviewed in one pass. Some candidate locations originated from model suggestions, and faint or overlapping traces remain ambiguous. AP50 measures box localization for local segments. See [final metrics](results/final_test_reviewed.json) and the [final workflow](status_update/line_loop_reframe/README.md).
+
+## October status update experiment
+
+The rest of this page documents the earlier exploratory detector and its open-loop, closed-loop, and black-dot categories.
 
 ## Task and data
 

@@ -1,0 +1,60 @@
+﻿role,frame,image,source_group_heuristic,existing_line_polylines,exact_duplicate_elsewhere,line_annotation_status,selection_note
+train_review,0,0501_300kx_1nm_clhaadf3_0006.jpg,0501_300kx_1nm_clhaadf3,14,,full_native_resolution_review_required,Candidate scope only; do not treat source line labels as complete.
+train_review,2,0501_300kx_1nm_clhaadf3_0010.jpg,0501_300kx_1nm_clhaadf3,10,,full_native_resolution_review_required,Candidate scope only; do not treat source line labels as complete.
+train_review,4,0501_300kx_1nm_clhaadf3_0014.jpg,0501_300kx_1nm_clhaadf3,16,,full_native_resolution_review_required,Candidate scope only; do not treat source line labels as complete.
+train_review,6,0501_300kx_1nm_clhaadf3_0018.jpg,0501_300kx_1nm_clhaadf3,11,,full_native_resolution_review_required,Candidate scope only; do not treat source line labels as complete.
+train_review,8,0501_300kx_1nm_clhaadf3_0022.jpg,0501_300kx_1nm_clhaadf3,9,,full_native_resolution_review_required,Candidate scope only; do not treat source line labels as complete.
+train_review,10,0501_300kx_1nm_clhaadf3_0026.jpg,0501_300kx_1nm_clhaadf3,4,,full_native_resolution_review_required,Candidate scope only; do not treat source line labels as complete.
+train_review,11,0501_300kx_1nm_clhaadf3_0028.jpg,0501_300kx_1nm_clhaadf3,8,,full_native_resolution_review_required,Candidate scope only; do not treat source line labels as complete.
+train_review,13,0501_300kx_1nm_clhaadf3_0031.jpg,0501_300kx_1nm_clhaadf3,4,,full_native_resolution_review_required,Candidate scope only; do not treat source line labels as complete.
+train_review,15,0501_300kx_1nm_clhaadf3_0036.jpg,0501_300kx_1nm_clhaadf3,6,,full_native_resolution_review_required,Candidate scope only; do not treat source line labels as complete.
+train_review,17,0501_300kx_1nm_clhaadf3_0040.jpg,0501_300kx_1nm_clhaadf3,1,,full_native_resolution_review_required,Candidate scope only; do not treat source line labels as complete.
+train_review,19,0501_300kx_1nm_clhaadf3_0046.jpg,0501_300kx_1nm_clhaadf3,4,,full_native_resolution_review_required,Candidate scope only; do not treat source line labels as complete.
+train_review,21,0501_300kx_1nm_clhaadf3_0050.jpg,0501_300kx_1nm_clhaadf3,6,,full_native_resolution_review_required,Candidate scope only; do not treat source line labels as complete.
+train_review,86,"BF X500K, 03 (2).jpg","BF X500K,",2,,full_native_resolution_review_required,Candidate scope only; do not treat source line labels as complete.
+train_review,90,"BF X500K, 05.jpg","BF X500K,",1,,full_native_resolution_review_required,Candidate scope only; do not treat source line labels as complete.
+train_review,94,"BF X500K, 07 (2).jpg","BF X500K,",3,,full_native_resolution_review_required,Candidate scope only; do not treat source line labels as complete.
+train_review,97,"BF X500K, 08.jpg","BF X500K,",3,,full_native_resolution_review_required,Candidate scope only; do not treat source line labels as complete.
+train_review,99,"BF X500K, 10 (2).jpg","BF X500K,",2,,full_native_resolution_review_required,Candidate scope only; do not treat source line labels as complete.
+train_review,103,"BF X500K, 11 (3).jpg","BF X500K,",6,,full_native_resolution_review_required,Candidate scope only; do not treat source line labels as complete.
+train_review,108,"BF X500K, 13 (3).jpg","BF X500K,",2,,full_native_resolution_review_required,Candidate scope only; do not treat source line labels as complete.
+train_review,111,"BF X500K, 16.jpg","BF X500K,",4,,full_native_resolution_review_required,Candidate scope only; do not treat source line labels as complete.
+train_review,70,5401_300kx_1nm_clhaadf3_0006.jpg,5401_300kx_1nm_clhaadf3,1,,full_native_resolution_review_required,Candidate scope only; do not treat source line labels as complete.
+train_review,71,5401_300kx_1nm_clhaadf3_0016.jpg,5401_300kx_1nm_clhaadf3,2,,full_native_resolution_review_required,Candidate scope only; do not treat source line labels as complete.
+train_review,74,5401_300kx_1nm_clhaadf3_0022.jpg,5401_300kx_1nm_clhaadf3,6,,full_native_resolution_review_required,Candidate scope only; do not treat source line labels as complete.
+train_review,76,5401_300kx_1nm_clhaadf3_0026.jpg,5401_300kx_1nm_clhaadf3,4,,full_native_resolution_review_required,Candidate scope only; do not treat source line labels as complete.
+train_review,131,grid1_roi1_500kx_0p5nm_haadf1_0001.jpg,grid1_roi1_500kx_0p5nm_haadf1,4,,full_native_resolution_review_required,Candidate scope only; do not treat source line labels as complete.
+train_review,134,grid1_roi1_500kx_0p5nm_haadf1_0007.jpg,grid1_roi1_500kx_0p5nm_haadf1,1,,full_native_resolution_review_required,Candidate scope only; do not treat source line labels as complete.
+train_review,135,grid1_roi1_500kx_0p5nm_haadf1_0009.jpg,grid1_roi1_500kx_0p5nm_haadf1,3,,full_native_resolution_review_required,Candidate scope only; do not treat source line labels as complete.
+train_review,137,grid1_roi1_500kx_0p5nm_haadf1_0013.jpg,grid1_roi1_500kx_0p5nm_haadf1,2,,full_native_resolution_review_required,Candidate scope only; do not treat source line labels as complete.
+train_review,139,grid1_roi1_500kx_0p5nm_haadf1_0017.jpg,grid1_roi1_500kx_0p5nm_haadf1,2,,full_native_resolution_review_required,Candidate scope only; do not treat source line labels as complete.
+train_review,140,grid1_roi1_500kx_0p5nm_haadf1_0019.jpg,grid1_roi1_500kx_0p5nm_haadf1,4,,full_native_resolution_review_required,Candidate scope only; do not treat source line labels as complete.
+train_review,145,grid1_roi1_500kx_0p5nm_haadf1_0029.jpg,grid1_roi1_500kx_0p5nm_haadf1,3,,full_native_resolution_review_required,Candidate scope only; do not treat source line labels as complete.
+train_review,148,grid1_roi2_500kx_0p5nm_haadf1_0037.jpg,grid1_roi2_500kx_0p5nm_haadf1,3,,full_native_resolution_review_required,Candidate scope only; do not treat source line labels as complete.
+train_review,149,grid1_roi2_500kx_0p5nm_haadf1_0039.jpg,grid1_roi2_500kx_0p5nm_haadf1,4,,full_native_resolution_review_required,Candidate scope only; do not treat source line labels as complete.
+train_review,151,grid1_roi2_500kx_0p5nm_haadf1_0044.jpg,grid1_roi2_500kx_0p5nm_haadf1,3,,full_native_resolution_review_required,Candidate scope only; do not treat source line labels as complete.
+train_review,152,grid1_roi2_500kx_0p5nm_haadf1_0045.jpg,grid1_roi2_500kx_0p5nm_haadf1,3,,full_native_resolution_review_required,Candidate scope only; do not treat source line labels as complete.
+train_review,155,grid1_roi2_500kx_0p5nm_haadf1_0051.jpg,grid1_roi2_500kx_0p5nm_haadf1,5,,full_native_resolution_review_required,Candidate scope only; do not treat source line labels as complete.
+train_review,156,grid1_roi2_500kx_0p5nm_haadf1_0053.jpg,grid1_roi2_500kx_0p5nm_haadf1,3,,full_native_resolution_review_required,Candidate scope only; do not treat source line labels as complete.
+train_review,158,grid1_roi2_500kx_0p5nm_haadf1_0057.jpg,grid1_roi2_500kx_0p5nm_haadf1,6,,full_native_resolution_review_required,Candidate scope only; do not treat source line labels as complete.
+train_review,162,grid1_roi2_500kx_0p5nm_haadf1_0065.jpg,grid1_roi2_500kx_0p5nm_haadf1,4,,full_native_resolution_review_required,Candidate scope only; do not treat source line labels as complete.
+train_review,164,grid1_roi2_500kx_0p5nm_haadf1_0069.jpg,grid1_roi2_500kx_0p5nm_haadf1,2,,full_native_resolution_review_required,Candidate scope only; do not treat source line labels as complete.
+test_review,54,2501_300kx_1nm_clhaadf3_0032.jpg,2501_300kx_1nm_clhaadf3,13,,full_native_resolution_review_required,Candidate scope only; do not treat source line labels as complete.
+test_review,55,2501_300kx_1nm_clhaadf3_0034.jpg,2501_300kx_1nm_clhaadf3,13,,full_native_resolution_review_required,Candidate scope only; do not treat source line labels as complete.
+test_review,56,2501_300kx_1nm_clhaadf3_0036.jpg,2501_300kx_1nm_clhaadf3,4,,full_native_resolution_review_required,Candidate scope only; do not treat source line labels as complete.
+test_review,57,2501_300kx_1nm_clhaadf3_0038.jpg,2501_300kx_1nm_clhaadf3,9,,full_native_resolution_review_required,Candidate scope only; do not treat source line labels as complete.
+test_review,58,2501_300kx_1nm_clhaadf3_0040.jpg,2501_300kx_1nm_clhaadf3,9,,full_native_resolution_review_required,Candidate scope only; do not treat source line labels as complete.
+test_review,59,2501_300kx_1nm_clhaadf3_0042.jpg,2501_300kx_1nm_clhaadf3,5,,full_native_resolution_review_required,Candidate scope only; do not treat source line labels as complete.
+test_review,60,2501_300kx_1nm_clhaadf3_0044.jpg,2501_300kx_1nm_clhaadf3,3,,full_native_resolution_review_required,Candidate scope only; do not treat source line labels as complete.
+test_review,61,2501_300kx_1nm_clhaadf3_0046.jpg,2501_300kx_1nm_clhaadf3,7,,full_native_resolution_review_required,Candidate scope only; do not treat source line labels as complete.
+test_review,62,2501_300kx_1nm_clhaadf3_0048.jpg,2501_300kx_1nm_clhaadf3,4,,full_native_resolution_review_required,Candidate scope only; do not treat source line labels as complete.
+test_review,63,2501_300kx_1nm_clhaadf3_0050.jpg,2501_300kx_1nm_clhaadf3,5,,full_native_resolution_review_required,Candidate scope only; do not treat source line labels as complete.
+test_review,64,2501_300kx_1nm_clhaadf3_0052.jpg,2501_300kx_1nm_clhaadf3,4,,full_native_resolution_review_required,Candidate scope only; do not treat source line labels as complete.
+test_review,65,2501_300kx_1nm_clhaadf3_0054.jpg,2501_300kx_1nm_clhaadf3,3,,full_native_resolution_review_required,Candidate scope only; do not treat source line labels as complete.
+val_review,112,K713_300kx_store4_grid1_0005.jpg,K713_300kx_store4_grid1,7,,full_native_resolution_review_required,Candidate scope only; do not treat source line labels as complete.
+val_review,113,K713_300kx_store4_grid1_0007.jpg,K713_300kx_store4_grid1,4,,full_native_resolution_review_required,Candidate scope only; do not treat source line labels as complete.
+val_review,114,K713_300kx_store4_grid1_0009.jpg,K713_300kx_store4_grid1,6,,full_native_resolution_review_required,Candidate scope only; do not treat source line labels as complete.
+val_review,115,K713_300kx_store4_grid1_0011.jpg,K713_300kx_store4_grid1,4,,full_native_resolution_review_required,Candidate scope only; do not treat source line labels as complete.
+val_review,116,K713_300kx_store4_grid1_0013.jpg,K713_300kx_store4_grid1,0,,full_native_resolution_review_required,Candidate scope only; do not treat source line labels as complete.
+val_review,117,K713_300kx_store4_grid1_0015.jpg,K713_300kx_store4_grid1,3,,full_native_resolution_review_required,Candidate scope only; do not treat source line labels as complete.
+val_review,118,K713_300kx_store4_grid1_0017.jpg,K713_300kx_store4_grid1,0,K713_300kx_store4_grid1_0017.jpg|K713_300kx_store4_grid1_0019.jpg,full_native_resolution_review_required,Candidate scope only; do not treat source line labels as complete.
